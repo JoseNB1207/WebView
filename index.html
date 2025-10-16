@@ -1,1 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReadFlow 📚</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>📚 ReadFlow</h1>
+    <p>Tu rutina diaria de lectura sin distracciones</p>
+  </header>
 
+  <main>
+    <div class="timer-container">
+      <div id="timer">25:00</div>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn">▶ Iniciar</button>
+      <button id="pauseBtn">⏸ Pausar</button>
+      <button id="resetBtn">🔄 Reiniciar</button>
+    </div>
+
+    <div class="sessions">
+      Sesiones completadas: <span id="sessionCount">0</span>
+    </div>
+
+    <div id="message"></div>
+  </main>
+
+  <footer>
+    <p>Hecho con ❤️ para lectores</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
